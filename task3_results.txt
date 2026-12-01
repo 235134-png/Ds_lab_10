@@ -1,0 +1,28 @@
+Dataset rows: 4521
+Train/validation/test rows: 2712 / 904 / 905
+
+Validation results (six candidates):
+KNN (n_neighbors=3): validation F1-score = 0.126
+KNN (n_neighbors=5): validation F1-score = 0.132
+KNN (n_neighbors=9): validation F1-score = 0.118
+Decision Tree (max_depth=3): validation F1-score = 0.053
+Decision Tree (max_depth=5): validation F1-score = 0.068
+Decision Tree (max_depth=8): validation F1-score = 0.230
+
+Selected classifier: Decision Tree (max_depth=8)
+Selected validation F1-score: 0.230
+
+Final test results:
+Confusion matrix:
+[[777  24]
+ [ 91  13]]
+Precision: 0.351
+Recall: 0.125
+F1-score: 0.184
+ROC-AUC: 0.550
+
+Conclusion:
+The selected model has a test recall of 0.125. Recall measures the proportion
+of actual subscribers correctly identified by the model. A false negative is an actual
+subscriber predicted as 'no'; higher recall generally means fewer actual subscribers
+are missed, so recall is important for this bank subscription problem.
